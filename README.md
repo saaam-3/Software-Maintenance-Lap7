@@ -9,6 +9,7 @@ A simple web application created as the final project for the Software Maintenan
 - Mark tasks as completed
 - Filter tasks (All / Pending / Completed)
 - Toggle Dark Mode
+- Simple and clean user interface
 
 ## Contributor
 - Asma
